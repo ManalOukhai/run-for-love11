@@ -1,0 +1,15 @@
+{
+  "OutputFoldersPerTargetSystem": {
+    "Local Machine": [
+      "out\\build\\x64-Debug",
+      "..\\..\\..\\..\\..\\mon_projet_install"
+    ]
+  },
+  "ExpandedNodes": [
+    "",
+    "\\include",
+    "\\src"
+  ],
+  "SelectedNode": "\\include\\AssetLoader.hpp",
+  "PreviewInSolutionExplorer": false
+}

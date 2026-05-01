@@ -1,0 +1,44 @@
+[
+{
+  "directory": "C:/Users/OUKHAI/OneDrive/Bureau/run-for-love11/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/game.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\game.dir\\src\\main.cpp.obj -c C:\\Users\\OUKHAI\\OneDrive\\Bureau\\run-for-love11\\src\\main.cpp",
+  "file": "C:/Users/OUKHAI/OneDrive/Bureau/run-for-love11/src/main.cpp",
+  "output": "CMakeFiles/game.dir/src/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/OUKHAI/OneDrive/Bureau/run-for-love11/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/game.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\game.dir\\src\\AssetLoader.cpp.obj -c C:\\Users\\OUKHAI\\OneDrive\\Bureau\\run-for-love11\\src\\AssetLoader.cpp",
+  "file": "C:/Users/OUKHAI/OneDrive/Bureau/run-for-love11/src/AssetLoader.cpp",
+  "output": "CMakeFiles/game.dir/src/AssetLoader.cpp.obj"
+},
+{
+  "directory": "C:/Users/OUKHAI/OneDrive/Bureau/run-for-love11/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/game.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\game.dir\\src\\Player.cpp.obj -c C:\\Users\\OUKHAI\\OneDrive\\Bureau\\run-for-love11\\src\\Player.cpp",
+  "file": "C:/Users/OUKHAI/OneDrive/Bureau/run-for-love11/src/Player.cpp",
+  "output": "CMakeFiles/game.dir/src/Player.cpp.obj"
+},
+{
+  "directory": "C:/Users/OUKHAI/OneDrive/Bureau/run-for-love11/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/game.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\game.dir\\src\\Obstacle.cpp.obj -c C:\\Users\\OUKHAI\\OneDrive\\Bureau\\run-for-love11\\src\\Obstacle.cpp",
+  "file": "C:/Users/OUKHAI/OneDrive/Bureau/run-for-love11/src/Obstacle.cpp",
+  "output": "CMakeFiles/game.dir/src/Obstacle.cpp.obj"
+},
+{
+  "directory": "C:/Users/OUKHAI/OneDrive/Bureau/run-for-love11/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/game.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\game.dir\\src\\Coin.cpp.obj -c C:\\Users\\OUKHAI\\OneDrive\\Bureau\\run-for-love11\\src\\Coin.cpp",
+  "file": "C:/Users/OUKHAI/OneDrive/Bureau/run-for-love11/src/Coin.cpp",
+  "output": "CMakeFiles/game.dir/src/Coin.cpp.obj"
+},
+{
+  "directory": "C:/Users/OUKHAI/OneDrive/Bureau/run-for-love11/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/game.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\game.dir\\src\\HUD.cpp.obj -c C:\\Users\\OUKHAI\\OneDrive\\Bureau\\run-for-love11\\src\\HUD.cpp",
+  "file": "C:/Users/OUKHAI/OneDrive/Bureau/run-for-love11/src/HUD.cpp",
+  "output": "CMakeFiles/game.dir/src/HUD.cpp.obj"
+},
+{
+  "directory": "C:/Users/OUKHAI/OneDrive/Bureau/run-for-love11/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/game.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\game.dir\\src\\Game.cpp.obj -c C:\\Users\\OUKHAI\\OneDrive\\Bureau\\run-for-love11\\src\\Game.cpp",
+  "file": "C:/Users/OUKHAI/OneDrive/Bureau/run-for-love11/src/Game.cpp",
+  "output": "CMakeFiles/game.dir/src/Game.cpp.obj"
+}
+]
